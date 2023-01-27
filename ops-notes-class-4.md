@@ -1,6 +1,6 @@
-**  What is Ubuntu?
+# **  What is Ubuntu?
 
-**  it is one of the most popular desktop Linux operating systems. The term Ubuntu derives from South Africa and roughly translates to "humanity toward others." The name is a nod to the Ubuntu project's commitment to the principles of open-source software development.
+## ### **  it is one of the most popular desktop Linux operating systems. The term Ubuntu derives from South Africa and roughly translates to "humanity toward others." The name is a nod to the Ubuntu project's commitment to the principles of open-source software development.
 
 
 Why would you choose to install the LTS version over regular Ubuntu releases? 
