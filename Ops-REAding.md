@@ -1,4 +1,4 @@
-# # ## Reading
+### ## # # ## Reading
 ## ## Linux command line for beginner: Read parts 1-3. The rest is a how-to guide; skim as time allows.
 
 ### Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
